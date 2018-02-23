@@ -21,4 +21,4 @@
 * [拼团结算](https://github.com/littlewhitestore/Moscow/wiki/11.-%E6%8B%BC%E5%9B%A2%E7%BB%93%E7%AE%97)
 * [拼团下单](https://github.com/littlewhitestore/Moscow/wiki/12.-%E6%8B%BC%E5%9B%A2%E4%B8%8B%E5%8D%95)
 * [拼团首页](https://github.com/littlewhitestore/Moscow/wiki/%E6%8B%BC%E5%9B%A2%E9%A6%96%E9%A1%B5)
-* [拼团首页](https://github.com/littlewhitestore/Moscow/wiki/%E6%8B%BC%E5%9B%A2%E5%95%86%E5%93%81%E8%AF%A6%E6%83%85)
+* [拼团商品详情](https://github.com/littlewhitestore/Moscow/wiki/%E6%8B%BC%E5%9B%A2%E5%95%86%E5%93%81%E8%AF%A6%E6%83%85)
