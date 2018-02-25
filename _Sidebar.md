@@ -10,6 +10,7 @@
 * [结算](https://github.com/littlewhitestore/Moscow/wiki/8.%E7%BB%93%E7%AE%97)
 * [下单](https://github.com/littlewhitestore/Moscow/wiki/9.-%E4%B8%8B%E5%8D%95)
 * [分享-待完成](https://github.com/littlewhitestore/Moscow/wiki/10.-%E5%88%86%E4%BA%AB)
+* [商品标签集合](https://github.com/littlewhitestore/Moscow/wiki/%E5%95%86%E5%93%81%E6%A0%87%E7%AD%BE%E9%9B%86%E5%90%88)
 
 ## 爬虫
 
