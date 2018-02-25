@@ -23,3 +23,4 @@
 * [拼团首页](https://github.com/littlewhitestore/Moscow/wiki/%E6%8B%BC%E5%9B%A2%E9%A6%96%E9%A1%B5)
 * [拼团商品详情](https://github.com/littlewhitestore/Moscow/wiki/%E6%8B%BC%E5%9B%A2%E5%95%86%E5%93%81%E8%AF%A6%E6%83%85)
 * [开团拼团详情](https://github.com/littlewhitestore/Moscow/wiki/%E5%BC%80%E5%9B%A2%E6%8B%BC%E5%9B%A2%E8%AF%A6%E6%83%85)
+* [参团拼团详情](https://github.com/littlewhitestore/Moscow/wiki/%E6%8B%BC%E5%9B%A2%E5%8F%82%E5%9B%A2%E8%AF%A6%E6%83%85)
